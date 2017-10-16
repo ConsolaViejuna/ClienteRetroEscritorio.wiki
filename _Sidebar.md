@@ -6,6 +6,6 @@
 * Recuperar los juegos de un programador dado
 ## Objetos
 * [Programador](https://github.com/ConsolaViejuna/ClienteRetroEscritorio/wiki/Programadores)
-* Sistema
+* [Sistema](https://github.com/ConsolaViejuna/ClienteRetroEscritorio/wiki/Sistema)
 * Género
 * Juego
