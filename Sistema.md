@@ -1,4 +1,3 @@
-## Objeto sistema
 Un sistema es la máquina donde el juego funcionará.
 El objeto sistema tiene las siguientes propiedades:
 * **Id:** Indentificador único del sistema
