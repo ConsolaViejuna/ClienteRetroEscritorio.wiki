@@ -1,4 +1,4 @@
-## Conectar con la API de el Cliente Retro
+## Conectar con la API
 ## LLamadas a la API
 * Recuperar los juegos
 ## Objetos
