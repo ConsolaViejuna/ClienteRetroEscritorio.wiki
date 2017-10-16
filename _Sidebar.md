@@ -5,7 +5,7 @@
 * Recuperar los géneros
 * Recuperar los juegos de un programador dado
 ## Objetos
-* Programadores
+* [Programadores](https://github.com/ConsolaViejuna/ClienteRetroEscritorio/wiki/Programadores)
 * Sistemas
 * Géneros
 * Juegos
