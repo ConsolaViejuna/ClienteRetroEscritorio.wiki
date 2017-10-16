@@ -2,7 +2,7 @@
 ## LLamadas a la API
 * [Recuperar los programadores](https://github.com/ConsolaViejuna/ClienteRetroEscritorio/wiki/Recuperar-los-programadores)
 * [Recuperar los sistemas](https://github.com/ConsolaViejuna/ClienteRetroEscritorio/wiki/Recuperar-los-sistemas)
-* Recuperar los géneros
+* [Recuperar los géneros](https://github.com/ConsolaViejuna/ClienteRetroEscritorio/wiki/Recuperar-los-g%C3%A9neros)
 * Recuperar los juegos
 ## Objetos
 * [Programador](https://github.com/ConsolaViejuna/ClienteRetroEscritorio/wiki/Programadores)
