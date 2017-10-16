@@ -7,5 +7,5 @@
 ## Objetos
 * [Programador](https://github.com/ConsolaViejuna/ClienteRetroEscritorio/wiki/Programadores)
 * [Sistema](https://github.com/ConsolaViejuna/ClienteRetroEscritorio/wiki/Sistema)
-* Género
+* [Género](https://github.com/ConsolaViejuna/ClienteRetroEscritorio/wiki/G%C3%A9nero)
 * Juego
