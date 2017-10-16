@@ -5,3 +5,7 @@
 * Recuperar los géneros
 * Recuperar los juegos de un programador dado
 ## Objetos
+* Programadores
+* Sistemas
+* Géneros
+* Juegos
