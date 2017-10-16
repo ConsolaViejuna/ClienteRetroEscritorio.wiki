@@ -3,7 +3,7 @@
 * [Recuperar los programadores](https://github.com/ConsolaViejuna/ClienteRetroEscritorio/wiki/Recuperar-los-programadores)
 * [Recuperar los sistemas](https://github.com/ConsolaViejuna/ClienteRetroEscritorio/wiki/Recuperar-los-sistemas)
 * Recuperar los géneros
-* Recuperar los juegos de un programador dado
+* Recuperar los juegos
 ## Objetos
 * [Programador](https://github.com/ConsolaViejuna/ClienteRetroEscritorio/wiki/Programadores)
 * [Sistema](https://github.com/ConsolaViejuna/ClienteRetroEscritorio/wiki/Sistema)
