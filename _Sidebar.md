@@ -1,4 +1,7 @@
 ## [Conectar con la API](https://github.com/ConsolaViejuna/ClienteRetroEscritorio/wiki/Conectar-con-la-API)
 ## LLamadas a la API
-* Recuperar los juegos
+* Recuperar los programadores
+* Recuperar los sistemas
+* Recuperar los géneros
+* Recuperar los juegos de un programador dado
 ## Objetos
