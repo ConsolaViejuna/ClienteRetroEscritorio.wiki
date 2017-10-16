@@ -8,4 +8,4 @@
 * [Programador](https://github.com/ConsolaViejuna/ClienteRetroEscritorio/wiki/Programadores)
 * [Sistema](https://github.com/ConsolaViejuna/ClienteRetroEscritorio/wiki/Sistema)
 * [Género](https://github.com/ConsolaViejuna/ClienteRetroEscritorio/wiki/G%C3%A9nero)
-* Juego
+* [Juego](https://github.com/ConsolaViejuna/ClienteRetroEscritorio/wiki/Juego)
