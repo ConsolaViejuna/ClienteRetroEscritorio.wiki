@@ -1,0 +1,2 @@
+## Conectar con la API
+Si quieres recuperar datos de de la API de el Cliente Retro, deberás de usar cualquier llamada descrita aquí, los parámetros se han de pasar vía **POST**, y siempre devolverá un objeto en **JSON**.
