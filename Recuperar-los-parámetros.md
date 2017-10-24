@@ -1,4 +1,4 @@
-Recupera los parámetros necesarios para trabajar con el Cliente Retro (TO-DO) 
+Recupera los parámetros necesarios para trabajar con el Cliente Retro **(TO-DO)** 
 * **URL:** http://clienteretro.consolaviejuna.com/controlador/parametrosControlador.php
 * **Parámetros:**  accion = cargar
 * **Método:** Post
