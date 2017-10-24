@@ -10,5 +10,9 @@
 * [Sistema](https://github.com/ConsolaViejuna/ClienteRetroEscritorio/wiki/Sistema)
 * [Género](https://github.com/ConsolaViejuna/ClienteRetroEscritorio/wiki/G%C3%A9nero)
 * [Juego](https://github.com/ConsolaViejuna/ClienteRetroEscritorio/wiki/Juego)
+* [Parámetros](https://github.com/ConsolaViejuna/ClienteRetroEscritorio/wiki/Par%C3%A1metros)
+
+
+
 
 
