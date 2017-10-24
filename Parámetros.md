@@ -1,4 +1,4 @@
-El objeto parámetros contiene las variables necesarias para hacer funcionar el Cliente Retro.** (TO-DO)**
+El objeto parámetros contiene las variables necesarias para hacer funcionar el Cliente Retro. **(TO-DO)**
 El objeto parámetro tiene las siguientes propiedades:
 * **versionActualizador:** Versión del programa que actualiza los juegos en el Cliente Retro de Escritorio, por defecto es 1 (números enteros).
 * **versionCaratulas:** Versión de el paquete de carátulas, por defecto es 1 (número entero)
