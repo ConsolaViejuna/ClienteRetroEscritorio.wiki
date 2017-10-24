@@ -5,6 +5,7 @@ El objeto juego tiene las siguientes propiedades:
 * **Programador:** Nombre completo del programador
 * **IdDistribuidor:** Identificador del distribuidor
 * **Distribuidor:** Nombre del distribuidor
+* **Fecha:** Fecha de salida del videojuego
 * **IdSistema:** Identificador del sistema
 * **Sistema:** Nombre del sistema
 * **Capturas:** Array con el nombre de varias capturas del juego
@@ -21,8 +22,6 @@ El objeto juego tiene las siguientes propiedades:
 * **Descripción:** Descripción corta del género
 * **EquipoDesarrollo:** Equipo de desarrollo, separado por caractéres especiales
 * **MaterialExtra:** JSON con un conjunto de enlaces y recursos sobre el juego
-
-**TO-DO (por hacer)**
 * **enlaceLinux:** Enlace donde se encuentra el juego en versión linux
 * **esJugableEscritorio:** Indica si el juego está preparado para el Cliente Retro de Escritorio
-* **anio:** Año de salida del juego 
+* **esCompatibleWine:** Indica si el juego se puede ejecutar en Linux vía Wine (sólo los juegos categorizados en sistema cómo x86) 
